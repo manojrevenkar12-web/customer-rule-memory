@@ -1,0 +1,25 @@
+.title { font-size: var(--s-xxl); margin-top: var(--sp-6); }
+.intro { color: var(--c-inkSoft); font-size: var(--s-md); max-width: 60ch; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); margin: var(--sp-5) 0; }
+.status { margin: 0; color: var(--c-inkSoft); font-size: var(--s-sm); font-variant-numeric: tabular-nums; flex-basis: 100%; }
+.primary, .secondary, .link { font: inherit; font-weight: 600; border-radius: var(--r-sm); cursor: pointer; padding: var(--sp-2) var(--sp-4); }
+.primary { background: var(--c-signal); color: var(--c-sheet); border: 1px solid var(--c-signal); }
+.primary:hover:not(:disabled) { background: var(--c-ink); border-color: var(--c-ink); }
+.secondary { background: var(--c-sheet); color: var(--c-ink); border: 1px solid var(--c-ink); }
+.link { background: none; border: 0; color: var(--c-harm); text-decoration: underline; padding-inline: var(--sp-2); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.weeks { display: flex; align-items: flex-end; gap: var(--sp-2); height: 120px; list-style: none; margin: 0 0 var(--sp-6); padding: 0 0 22px;
+  border-bottom: 1px solid var(--c-rule); position: relative; }
+.weeks li { position: relative; flex: 0 0 28px; height: 100%; display: flex; align-items: flex-end; }
+.col { display: block; width: 100%; background: var(--c-people); border-radius: 4px 4px 0 0; transform-origin: bottom; }
+.wk { position: absolute; bottom: -20px; width: 100%; text-align: center; font-size: var(--s-xs); color: var(--c-inkSoft); }
+.tabs { display: flex; flex-wrap: wrap; gap: var(--sp-1); border-bottom: 1px solid var(--c-rule); }
+.tab { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--sp-2) var(--sp-3); cursor: pointer; color: var(--c-inkSoft); }
+.tab[aria-selected="true"] { color: var(--c-ink); border-bottom-color: var(--c-signal); font-weight: 600; }
+.n { font-size: var(--s-xs); font-weight: 400; }
+.rules { list-style: none; margin: var(--sp-4) 0 0; padding: 0; display: grid; gap: var(--sp-2); }
+.rule { background: var(--c-sheet); border: 1px solid var(--c-rule); border-radius: var(--r-md); padding: var(--sp-3) var(--sp-4); }
+.ruleHead { display: flex; justify-content: space-between; gap: var(--sp-3); align-items: baseline; }
+.pill { font-size: var(--s-xs); font-weight: 600; padding: 2px var(--sp-2); border-radius: var(--r-sm); white-space: nowrap; }
+.meta { margin: var(--sp-1) 0 0; font-size: var(--s-sm); color: var(--c-inkSoft); }
+.actions { display: flex; gap: var(--sp-2); margin-top: var(--sp-3); }

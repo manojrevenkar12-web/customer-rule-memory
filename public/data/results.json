@@ -1,0 +1,2292 @@
+{
+ "split": "dev",
+ "weeks": 12,
+ "customers": 80,
+ "lead": "platform",
+ "designs": [
+  {
+   "id": "no_memory",
+   "label": "No memory",
+   "note": "the agent produces the default output every time; operators correct it every time.",
+   "tasks": 6188,
+   "right_first_time": 0.4861,
+   "edits": 3965,
+   "edits_per_100": 64.0756,
+   "operator_hours": 382.8,
+   "customer_errors": 277,
+   "harm": 0,
+   "learn_weeks_median": null,
+   "never_learned": null,
+   "truth_rules": 231,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 0,
+   "statuses": {},
+   "late": {
+    "tasks": 2068,
+    "right_first_time": 0.442,
+    "edits": 1499,
+    "edits_per_100": 72.4855,
+    "operator_hours": 139.0167,
+    "customer_errors": 91,
+    "harm": 0
+   }
+  },
+  {
+   "id": "manual_config",
+   "label": "Rules configured by hand from emails",
+   "note": "people read customers' emails and configure the rule by hand a week later (80% of the time). What customers never write down stays manual.",
+   "tasks": 6188,
+   "right_first_time": 0.5847,
+   "edits": 3047,
+   "edits_per_100": 49.2405,
+   "operator_hours": 316.8167,
+   "customer_errors": 216,
+   "harm": 1,
+   "learn_weeks_median": null,
+   "never_learned": null,
+   "truth_rules": 231,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 0,
+   "statuses": {},
+   "late": {
+    "tasks": 2068,
+    "right_first_time": 0.5585,
+    "edits": 1114,
+    "edits_per_100": 53.8685,
+    "operator_hours": 111.7833,
+    "customer_errors": 69,
+    "harm": 1
+   }
+  },
+  {
+   "id": "notes_memory",
+   "label": "Free-text notes in the prompt",
+   "note": "every correction and email becomes a note in the agent's prompt; nothing is typed, checked or removed, and the agent follows a relevant note 75% of the time.",
+   "tasks": 6188,
+   "right_first_time": 0.6972,
+   "edits": 2000,
+   "edits_per_100": 32.3206,
+   "operator_hours": 223.2167,
+   "customer_errors": 144,
+   "harm": 468,
+   "learn_weeks_median": null,
+   "never_learned": null,
+   "truth_rules": 231,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 0,
+   "statuses": {},
+   "late": {
+    "tasks": 2068,
+    "right_first_time": 0.6006,
+    "edits": 862,
+    "edits_per_100": 41.6828,
+    "operator_hours": 84.1,
+    "customer_errors": 64,
+    "harm": 273
+   }
+  },
+  {
+   "id": "learn_no_replay",
+   "label": "Learned rules, no replay",
+   "note": "The platform with this one part changed.",
+   "tasks": 6188,
+   "right_first_time": 0.755,
+   "edits": 1608,
+   "edits_per_100": 25.9858,
+   "operator_hours": 184.35,
+   "customer_errors": 121,
+   "harm": 376,
+   "learn_weeks_median": 0,
+   "never_learned": 22,
+   "truth_rules": 231,
+   "conflicts_resolved": 111,
+   "wrong_rules_active": 166,
+   "statuses": {
+    "active": 387,
+    "retired": 180,
+    "superseded": 111
+   },
+   "late": {
+    "tasks": 2068,
+    "right_first_time": 0.7128,
+    "edits": 595,
+    "edits_per_100": 28.7718,
+    "operator_hours": 60.3667,
+    "customer_errors": 40,
+    "harm": 215
+   }
+  },
+  {
+   "id": "learn_no_scope",
+   "label": "Learned rules, no scope narrowing",
+   "note": "The platform with this one part changed.",
+   "tasks": 6188,
+   "right_first_time": 0.7919,
+   "edits": 1426,
+   "edits_per_100": 23.0446,
+   "operator_hours": 208.0333,
+   "customer_errors": 102,
+   "harm": 19,
+   "learn_weeks_median": 1,
+   "never_learned": 44,
+   "truth_rules": 231,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 12,
+   "statuses": {
+    "active": 213,
+    "candidate": 232,
+    "retired": 18
+   },
+   "late": {
+    "tasks": 2068,
+    "right_first_time": 0.8298,
+    "edits": 384,
+    "edits_per_100": 18.5687,
+    "operator_hours": 62.9667,
+    "customer_errors": 22,
+    "harm": 7
+   }
+  },
+  {
+   "id": "learn_no_staleness",
+   "label": "Learned rules, never retired",
+   "note": "The platform with this one part changed.",
+   "tasks": 6188,
+   "right_first_time": 0.7996,
+   "edits": 1349,
+   "edits_per_100": 21.8003,
+   "operator_hours": 200.5333,
+   "customer_errors": 100,
+   "harm": 35,
+   "learn_weeks_median": 1,
+   "never_learned": 42,
+   "truth_rules": 231,
+   "conflicts_resolved": 8,
+   "wrong_rules_active": 48,
+   "statuses": {
+    "active": 252,
+    "candidate": 217,
+    "rejected": 14,
+    "superseded": 8,
+    "retired": 4
+   },
+   "late": {
+    "tasks": 2068,
+    "right_first_time": 0.8361,
+    "edits": 355,
+    "edits_per_100": 17.1663,
+    "operator_hours": 60.3,
+    "customer_errors": 25,
+    "harm": 16
+   }
+  },
+  {
+   "id": "platform",
+   "label": "Platform (all of it)",
+   "note": "typed rules with scope and provenance, activated only after replay against the customer's accepted work, scope narrowed when replay fails, retired when operators keep undoing them, expired when temporary.",
+   "tasks": 6188,
+   "right_first_time": 0.8022,
+   "edits": 1345,
+   "edits_per_100": 21.7356,
+   "operator_hours": 200.7333,
+   "customer_errors": 97,
+   "harm": 19,
+   "learn_weeks_median": 1,
+   "never_learned": 43,
+   "truth_rules": 231,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 40,
+   "statuses": {
+    "active": 240,
+    "candidate": 224,
+    "retired": 19,
+    "rejected": 13
+   },
+   "late": {
+    "tasks": 2068,
+    "right_first_time": 0.8404,
+    "edits": 357,
+    "edits_per_100": 17.2631,
+    "operator_hours": 60.7667,
+    "customer_errors": 23,
+    "harm": 7
+   }
+  }
+ ],
+ "weekly": [
+  {
+   "week": 0,
+   "no_memory": {
+    "tasks": 512,
+    "right_first_time": 0.5352,
+    "edits": 278,
+    "edits_per_100": 54.2969,
+    "operator_hours": 28.25,
+    "customer_errors": 23,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 512,
+    "right_first_time": 0.5352,
+    "edits": 278,
+    "edits_per_100": 54.2969,
+    "operator_hours": 28.25,
+    "customer_errors": 23,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 512,
+    "right_first_time": 0.7441,
+    "edits": 148,
+    "edits_per_100": 28.9063,
+    "operator_hours": 18.1833,
+    "customer_errors": 11,
+    "harm": 6
+   },
+   "learn_no_replay": {
+    "tasks": 512,
+    "right_first_time": 0.5352,
+    "edits": 278,
+    "edits_per_100": 54.2969,
+    "operator_hours": 28.25,
+    "customer_errors": 23,
+    "harm": 0
+   },
+   "learn_no_scope": {
+    "tasks": 512,
+    "right_first_time": 0.5352,
+    "edits": 278,
+    "edits_per_100": 54.2969,
+    "operator_hours": 28.25,
+    "customer_errors": 23,
+    "harm": 0
+   },
+   "learn_no_staleness": {
+    "tasks": 512,
+    "right_first_time": 0.5352,
+    "edits": 278,
+    "edits_per_100": 54.2969,
+    "operator_hours": 28.25,
+    "customer_errors": 23,
+    "harm": 0
+   },
+   "platform": {
+    "tasks": 512,
+    "right_first_time": 0.5352,
+    "edits": 278,
+    "edits_per_100": 54.2969,
+    "operator_hours": 28.25,
+    "customer_errors": 23,
+    "harm": 0
+   }
+  },
+  {
+   "week": 1,
+   "no_memory": {
+    "tasks": 514,
+    "right_first_time": 0.5253,
+    "edits": 285,
+    "edits_per_100": 55.4475,
+    "operator_hours": 29.4667,
+    "customer_errors": 17,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 514,
+    "right_first_time": 0.6342,
+    "edits": 208,
+    "edits_per_100": 40.4669,
+    "operator_hours": 24.15,
+    "customer_errors": 12,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 514,
+    "right_first_time": 0.8016,
+    "edits": 105,
+    "edits_per_100": 20.428,
+    "operator_hours": 15.5,
+    "customer_errors": 6,
+    "harm": 11
+   },
+   "learn_no_replay": {
+    "tasks": 514,
+    "right_first_time": 0.8482,
+    "edits": 87,
+    "edits_per_100": 16.9261,
+    "operator_hours": 13.5167,
+    "customer_errors": 5,
+    "harm": 14
+   },
+   "learn_no_scope": {
+    "tasks": 514,
+    "right_first_time": 0.7899,
+    "edits": 115,
+    "edits_per_100": 22.3735,
+    "operator_hours": 17.4167,
+    "customer_errors": 7,
+    "harm": 2
+   },
+   "learn_no_staleness": {
+    "tasks": 514,
+    "right_first_time": 0.7899,
+    "edits": 113,
+    "edits_per_100": 21.9844,
+    "operator_hours": 17.2167,
+    "customer_errors": 7,
+    "harm": 2
+   },
+   "platform": {
+    "tasks": 514,
+    "right_first_time": 0.7899,
+    "edits": 113,
+    "edits_per_100": 21.9844,
+    "operator_hours": 17.2167,
+    "customer_errors": 7,
+    "harm": 2
+   }
+  },
+  {
+   "week": 2,
+   "no_memory": {
+    "tasks": 525,
+    "right_first_time": 0.5429,
+    "edits": 286,
+    "edits_per_100": 54.4762,
+    "operator_hours": 30.05,
+    "customer_errors": 22,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 525,
+    "right_first_time": 0.6495,
+    "edits": 215,
+    "edits_per_100": 40.9524,
+    "operator_hours": 24.7833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 525,
+    "right_first_time": 0.8114,
+    "edits": 108,
+    "edits_per_100": 20.5714,
+    "operator_hours": 16.15,
+    "customer_errors": 7,
+    "harm": 14
+   },
+   "learn_no_replay": {
+    "tasks": 525,
+    "right_first_time": 0.8495,
+    "edits": 89,
+    "edits_per_100": 16.9524,
+    "operator_hours": 13.4167,
+    "customer_errors": 6,
+    "harm": 12
+   },
+   "learn_no_scope": {
+    "tasks": 525,
+    "right_first_time": 0.8133,
+    "edits": 109,
+    "edits_per_100": 20.7619,
+    "operator_hours": 17.6333,
+    "customer_errors": 10,
+    "harm": 1
+   },
+   "learn_no_staleness": {
+    "tasks": 525,
+    "right_first_time": 0.8381,
+    "edits": 98,
+    "edits_per_100": 18.6667,
+    "operator_hours": 16.65,
+    "customer_errors": 8,
+    "harm": 1
+   },
+   "platform": {
+    "tasks": 525,
+    "right_first_time": 0.8381,
+    "edits": 98,
+    "edits_per_100": 18.6667,
+    "operator_hours": 16.65,
+    "customer_errors": 8,
+    "harm": 1
+   }
+  },
+  {
+   "week": 3,
+   "no_memory": {
+    "tasks": 512,
+    "right_first_time": 0.5293,
+    "edits": 297,
+    "edits_per_100": 58.0078,
+    "operator_hours": 29.4167,
+    "customer_errors": 20,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 512,
+    "right_first_time": 0.6133,
+    "edits": 235,
+    "edits_per_100": 45.8984,
+    "operator_hours": 24.75,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 512,
+    "right_first_time": 0.7617,
+    "edits": 133,
+    "edits_per_100": 25.9766,
+    "operator_hours": 16.9,
+    "customer_errors": 10,
+    "harm": 21
+   },
+   "learn_no_replay": {
+    "tasks": 512,
+    "right_first_time": 0.8223,
+    "edits": 97,
+    "edits_per_100": 18.9453,
+    "operator_hours": 13.1667,
+    "customer_errors": 9,
+    "harm": 20
+   },
+   "learn_no_scope": {
+    "tasks": 512,
+    "right_first_time": 0.7695,
+    "edits": 122,
+    "edits_per_100": 23.8281,
+    "operator_hours": 17.5,
+    "customer_errors": 10,
+    "harm": 1
+   },
+   "learn_no_staleness": {
+    "tasks": 512,
+    "right_first_time": 0.7891,
+    "edits": 111,
+    "edits_per_100": 21.6797,
+    "operator_hours": 16.3833,
+    "customer_errors": 9,
+    "harm": 1
+   },
+   "platform": {
+    "tasks": 512,
+    "right_first_time": 0.7891,
+    "edits": 111,
+    "edits_per_100": 21.6797,
+    "operator_hours": 16.3833,
+    "customer_errors": 9,
+    "harm": 1
+   }
+  },
+  {
+   "week": 4,
+   "no_memory": {
+    "tasks": 520,
+    "right_first_time": 0.5192,
+    "edits": 305,
+    "edits_per_100": 58.6538,
+    "operator_hours": 29.2,
+    "customer_errors": 32,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 520,
+    "right_first_time": 0.625,
+    "edits": 227,
+    "edits_per_100": 43.6538,
+    "operator_hours": 23.95,
+    "customer_errors": 21,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 520,
+    "right_first_time": 0.7788,
+    "edits": 124,
+    "edits_per_100": 23.8462,
+    "operator_hours": 16.0667,
+    "customer_errors": 11,
+    "harm": 22
+   },
+   "learn_no_replay": {
+    "tasks": 520,
+    "right_first_time": 0.8212,
+    "edits": 97,
+    "edits_per_100": 18.6538,
+    "operator_hours": 12.9667,
+    "customer_errors": 6,
+    "harm": 18
+   },
+   "learn_no_scope": {
+    "tasks": 520,
+    "right_first_time": 0.8096,
+    "edits": 108,
+    "edits_per_100": 20.7692,
+    "operator_hours": 16.05,
+    "customer_errors": 12,
+    "harm": 1
+   },
+   "learn_no_staleness": {
+    "tasks": 520,
+    "right_first_time": 0.8192,
+    "edits": 99,
+    "edits_per_100": 19.0385,
+    "operator_hours": 15.1,
+    "customer_errors": 10,
+    "harm": 1
+   },
+   "platform": {
+    "tasks": 520,
+    "right_first_time": 0.8192,
+    "edits": 99,
+    "edits_per_100": 19.0385,
+    "operator_hours": 15.1,
+    "customer_errors": 10,
+    "harm": 1
+   }
+  },
+  {
+   "week": 5,
+   "no_memory": {
+    "tasks": 516,
+    "right_first_time": 0.4516,
+    "edits": 355,
+    "edits_per_100": 68.7984,
+    "operator_hours": 33.4,
+    "customer_errors": 30,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 516,
+    "right_first_time": 0.5601,
+    "edits": 265,
+    "edits_per_100": 51.3566,
+    "operator_hours": 26.65,
+    "customer_errors": 23,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 516,
+    "right_first_time": 0.6957,
+    "edits": 166,
+    "edits_per_100": 32.1705,
+    "operator_hours": 18.6333,
+    "customer_errors": 11,
+    "harm": 37
+   },
+   "learn_no_replay": {
+    "tasks": 516,
+    "right_first_time": 0.7888,
+    "edits": 110,
+    "edits_per_100": 21.3178,
+    "operator_hours": 13.4667,
+    "customer_errors": 12,
+    "harm": 31
+   },
+   "learn_no_scope": {
+    "tasks": 516,
+    "right_first_time": 0.814,
+    "edits": 102,
+    "edits_per_100": 19.7674,
+    "operator_hours": 16.0167,
+    "customer_errors": 9,
+    "harm": 2
+   },
+   "learn_no_staleness": {
+    "tasks": 516,
+    "right_first_time": 0.8256,
+    "edits": 96,
+    "edits_per_100": 18.6047,
+    "operator_hours": 15.6833,
+    "customer_errors": 8,
+    "harm": 3
+   },
+   "platform": {
+    "tasks": 516,
+    "right_first_time": 0.8275,
+    "edits": 95,
+    "edits_per_100": 18.4109,
+    "operator_hours": 15.6333,
+    "customer_errors": 8,
+    "harm": 2
+   }
+  },
+  {
+   "week": 6,
+   "no_memory": {
+    "tasks": 520,
+    "right_first_time": 0.4981,
+    "edits": 313,
+    "edits_per_100": 60.1923,
+    "operator_hours": 31.1167,
+    "customer_errors": 22,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 520,
+    "right_first_time": 0.5904,
+    "edits": 246,
+    "edits_per_100": 47.3077,
+    "operator_hours": 25.9167,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 520,
+    "right_first_time": 0.7192,
+    "edits": 158,
+    "edits_per_100": 30.3846,
+    "operator_hours": 17.6167,
+    "customer_errors": 11,
+    "harm": 39
+   },
+   "learn_no_replay": {
+    "tasks": 520,
+    "right_first_time": 0.8096,
+    "edits": 113,
+    "edits_per_100": 21.7308,
+    "operator_hours": 13.9667,
+    "customer_errors": 8,
+    "harm": 32
+   },
+   "learn_no_scope": {
+    "tasks": 520,
+    "right_first_time": 0.8404,
+    "edits": 98,
+    "edits_per_100": 18.8462,
+    "operator_hours": 15.4833,
+    "customer_errors": 6,
+    "harm": 3
+   },
+   "learn_no_staleness": {
+    "tasks": 520,
+    "right_first_time": 0.8462,
+    "edits": 91,
+    "edits_per_100": 17.5,
+    "operator_hours": 14.6667,
+    "customer_errors": 6,
+    "harm": 6
+   },
+   "platform": {
+    "tasks": 520,
+    "right_first_time": 0.8519,
+    "edits": 88,
+    "edits_per_100": 16.9231,
+    "operator_hours": 14.5333,
+    "customer_errors": 6,
+    "harm": 3
+   }
+  },
+  {
+   "week": 7,
+   "no_memory": {
+    "tasks": 501,
+    "right_first_time": 0.4631,
+    "edits": 347,
+    "edits_per_100": 69.2615,
+    "operator_hours": 32.8833,
+    "customer_errors": 20,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 501,
+    "right_first_time": 0.5729,
+    "edits": 259,
+    "edits_per_100": 51.6966,
+    "operator_hours": 26.5833,
+    "customer_errors": 14,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 501,
+    "right_first_time": 0.6487,
+    "edits": 196,
+    "edits_per_100": 39.1218,
+    "operator_hours": 20.0667,
+    "customer_errors": 13,
+    "harm": 45
+   },
+   "learn_no_replay": {
+    "tasks": 501,
+    "right_first_time": 0.7305,
+    "edits": 142,
+    "edits_per_100": 28.3433,
+    "operator_hours": 15.2333,
+    "customer_errors": 12,
+    "harm": 34
+   },
+   "learn_no_scope": {
+    "tasks": 501,
+    "right_first_time": 0.8084,
+    "edits": 110,
+    "edits_per_100": 21.9561,
+    "operator_hours": 16.7167,
+    "customer_errors": 3,
+    "harm": 2
+   },
+   "learn_no_staleness": {
+    "tasks": 501,
+    "right_first_time": 0.8044,
+    "edits": 108,
+    "edits_per_100": 21.5569,
+    "operator_hours": 16.2833,
+    "customer_errors": 4,
+    "harm": 5
+   },
+   "platform": {
+    "tasks": 501,
+    "right_first_time": 0.8104,
+    "edits": 106,
+    "edits_per_100": 21.1577,
+    "operator_hours": 16.2,
+    "customer_errors": 3,
+    "harm": 2
+   }
+  },
+  {
+   "week": 8,
+   "no_memory": {
+    "tasks": 533,
+    "right_first_time": 0.4728,
+    "edits": 368,
+    "edits_per_100": 69.0432,
+    "operator_hours": 33.9167,
+    "customer_errors": 22,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 533,
+    "right_first_time": 0.5872,
+    "edits": 273,
+    "edits_per_100": 51.2195,
+    "operator_hours": 27.4167,
+    "customer_errors": 15,
+    "harm": 1
+   },
+   "notes_memory": {
+    "tasks": 533,
+    "right_first_time": 0.6398,
+    "edits": 200,
+    "edits_per_100": 37.5235,
+    "operator_hours": 20.3833,
+    "customer_errors": 18,
+    "harm": 59
+   },
+   "learn_no_replay": {
+    "tasks": 533,
+    "right_first_time": 0.7054,
+    "edits": 161,
+    "edits_per_100": 30.2064,
+    "operator_hours": 16.3,
+    "customer_errors": 11,
+    "harm": 48
+   },
+   "learn_no_scope": {
+    "tasks": 533,
+    "right_first_time": 0.7974,
+    "edits": 119,
+    "edits_per_100": 22.3265,
+    "operator_hours": 17.1667,
+    "customer_errors": 8,
+    "harm": 2
+   },
+   "learn_no_staleness": {
+    "tasks": 533,
+    "right_first_time": 0.8068,
+    "edits": 112,
+    "edits_per_100": 21.0131,
+    "operator_hours": 16.7,
+    "customer_errors": 9,
+    "harm": 5
+   },
+   "platform": {
+    "tasks": 533,
+    "right_first_time": 0.803,
+    "edits": 115,
+    "edits_per_100": 21.576,
+    "operator_hours": 16.7667,
+    "customer_errors": 8,
+    "harm": 2
+   }
+  },
+  {
+   "week": 9,
+   "no_memory": {
+    "tasks": 519,
+    "right_first_time": 0.4374,
+    "edits": 378,
+    "edits_per_100": 72.8324,
+    "operator_hours": 34.6333,
+    "customer_errors": 19,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 519,
+    "right_first_time": 0.5626,
+    "edits": 275,
+    "edits_per_100": 52.9865,
+    "operator_hours": 27.6667,
+    "customer_errors": 15,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 519,
+    "right_first_time": 0.6012,
+    "edits": 216,
+    "edits_per_100": 41.6185,
+    "operator_hours": 21.2,
+    "customer_errors": 11,
+    "harm": 63
+   },
+   "learn_no_replay": {
+    "tasks": 519,
+    "right_first_time": 0.7206,
+    "edits": 147,
+    "edits_per_100": 28.3237,
+    "operator_hours": 15.2833,
+    "customer_errors": 6,
+    "harm": 44
+   },
+   "learn_no_scope": {
+    "tasks": 519,
+    "right_first_time": 0.8054,
+    "edits": 109,
+    "edits_per_100": 21.0019,
+    "operator_hours": 16.4,
+    "customer_errors": 4,
+    "harm": 2
+   },
+   "learn_no_staleness": {
+    "tasks": 519,
+    "right_first_time": 0.817,
+    "edits": 99,
+    "edits_per_100": 19.0751,
+    "operator_hours": 15.35,
+    "customer_errors": 5,
+    "harm": 4
+   },
+   "platform": {
+    "tasks": 519,
+    "right_first_time": 0.8208,
+    "edits": 101,
+    "edits_per_100": 19.4605,
+    "operator_hours": 15.6333,
+    "customer_errors": 4,
+    "harm": 2
+   }
+  },
+  {
+   "week": 10,
+   "no_memory": {
+    "tasks": 499,
+    "right_first_time": 0.4289,
+    "edits": 362,
+    "edits_per_100": 72.5451,
+    "operator_hours": 33.8333,
+    "customer_errors": 27,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 499,
+    "right_first_time": 0.5411,
+    "edits": 277,
+    "edits_per_100": 55.511,
+    "operator_hours": 27.6167,
+    "customer_errors": 21,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 499,
+    "right_first_time": 0.5852,
+    "edits": 208,
+    "edits_per_100": 41.6834,
+    "operator_hours": 20.4167,
+    "customer_errors": 24,
+    "harm": 72
+   },
+   "learn_no_replay": {
+    "tasks": 499,
+    "right_first_time": 0.7214,
+    "edits": 134,
+    "edits_per_100": 26.8537,
+    "operator_hours": 13.85,
+    "customer_errors": 14,
+    "harm": 51
+   },
+   "learn_no_scope": {
+    "tasks": 499,
+    "right_first_time": 0.8337,
+    "edits": 90,
+    "edits_per_100": 18.0361,
+    "operator_hours": 15.1833,
+    "customer_errors": 6,
+    "harm": 3
+   },
+   "learn_no_staleness": {
+    "tasks": 499,
+    "right_first_time": 0.8397,
+    "edits": 81,
+    "edits_per_100": 16.2325,
+    "operator_hours": 14.4667,
+    "customer_errors": 7,
+    "harm": 4
+   },
+   "platform": {
+    "tasks": 499,
+    "right_first_time": 0.8477,
+    "edits": 82,
+    "edits_per_100": 16.4329,
+    "operator_hours": 14.7167,
+    "customer_errors": 6,
+    "harm": 3
+   }
+  },
+  {
+   "week": 11,
+   "no_memory": {
+    "tasks": 517,
+    "right_first_time": 0.4275,
+    "edits": 391,
+    "edits_per_100": 75.6286,
+    "operator_hours": 36.6333,
+    "customer_errors": 23,
+    "harm": 0
+   },
+   "manual_config": {
+    "tasks": 517,
+    "right_first_time": 0.5416,
+    "edits": 289,
+    "edits_per_100": 55.8994,
+    "operator_hours": 29.0833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   "notes_memory": {
+    "tasks": 517,
+    "right_first_time": 0.5745,
+    "edits": 238,
+    "edits_per_100": 46.0348,
+    "operator_hours": 22.1,
+    "customer_errors": 11,
+    "harm": 79
+   },
+   "learn_no_replay": {
+    "tasks": 517,
+    "right_first_time": 0.7041,
+    "edits": 153,
+    "edits_per_100": 29.5938,
+    "operator_hours": 14.9333,
+    "customer_errors": 9,
+    "harm": 72
+   },
+   "learn_no_scope": {
+    "tasks": 517,
+    "right_first_time": 0.8839,
+    "edits": 66,
+    "edits_per_100": 12.766,
+    "operator_hours": 14.2167,
+    "customer_errors": 4,
+    "harm": 0
+   },
+   "learn_no_staleness": {
+    "tasks": 517,
+    "right_first_time": 0.882,
+    "edits": 63,
+    "edits_per_100": 12.1857,
+    "operator_hours": 13.7833,
+    "customer_errors": 4,
+    "harm": 3
+   },
+   "platform": {
+    "tasks": 517,
+    "right_first_time": 0.8917,
+    "edits": 59,
+    "edits_per_100": 11.412,
+    "operator_hours": 13.65,
+    "customer_errors": 5,
+    "harm": 0
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "rule-2",
+   "customer": "cus-51b415e2",
+   "rule": "No deliveries on Fri at DC Venlo",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-24d58f88",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 4,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-51b415e2",
+     "consignee": "DC Venlo"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "No deliveries on Fri at DC Venlo (from email eml-24d58f88)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 0 of 0 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-3",
+   "customer": "cus-51b415e2",
+   "rule": "Invoices only on Tue",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-abf9870c",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-dbc07dd0",
+     "week": 1
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 9,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-51b415e2"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Invoices only on Tue (from correction cor-abf9870c)"
+    },
+    {
+     "week": 1,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-7",
+   "customer": "cus-0002ec61",
+   "rule": "Call THC \"THC\" for air",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-e8b2862c",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 2,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61",
+     "mode": "air"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Call THC \"THC\" for air (from email eml-e8b2862c)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 0 of 0 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-8",
+   "customer": "cus-0002ec61",
+   "rule": "Deliveries only 7:00–11:00 at DC Duisburg",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-1a7e0570",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-151ef957",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 4,
+    "breaks": 0,
+    "tasks": 5,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61",
+     "consignee": "DC Duisburg"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Deliveries only 7:00–11:00 at DC Duisburg (from email eml-1a7e0570)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 4 of 4 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-9",
+   "customer": "cus-0002ec61",
+   "rule": "Deliveries only 7:00–11:00",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-80e76759",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-8a1ca257",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-f517e35a",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 14,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Deliveries only 7:00–11:00 (from correction cor-80e76759)"
+    }
+   ]
+  },
+  {
+   "id": "rule-10",
+   "customer": "cus-0002ec61",
+   "rule": "No deliveries on Wed at DC Duisburg",
+   "status": "retired",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-dab24aeb",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 5,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61",
+     "consignee": "DC Duisburg"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "No deliveries on Wed at DC Duisburg (from correction cor-dab24aeb)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    },
+    {
+     "week": 9,
+     "what": "retired",
+     "detail": "operators undid it 2 times in 2 weeks"
+    }
+   ]
+  },
+  {
+   "id": "rule-11",
+   "customer": "cus-0002ec61",
+   "rule": "No deliveries on Thu",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-6e3d70fd",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-02aac9a6",
+     "week": 9
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 19,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "No deliveries on Thu (from correction cor-6e3d70fd)"
+    },
+    {
+     "week": 10,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-46",
+   "customer": "cus-0deaabae",
+   "rule": "Invoices only on Tue",
+   "status": "rejected",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-fa3b5b5e",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 3,
+    "breaks": 2,
+    "tasks": 15,
+    "precision": 0.6,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Invoices only on Tue (from correction cor-fa3b5b5e)"
+    },
+    {
+     "week": 1,
+     "what": "narrowed",
+     "detail": "Invoices only on Tue for truck"
+    }
+   ]
+  },
+  {
+   "id": "rule-47",
+   "customer": "cus-0deaabae",
+   "rule": "Invoice in EUR",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-34f213c6",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-d746afd3",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-c9189a26",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-c3b666c4",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 4,
+    "breaks": 0,
+    "tasks": 6,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Invoice in EUR (from correction cor-34f213c6)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 4 of 4 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-48",
+   "customer": "cus-0deaabae",
+   "rule": "No deliveries on Thu",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-a94f07eb",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-370379ee",
+     "week": 1
+    }
+   ],
+   "replay": {
+    "explains": 3,
+    "breaks": 0,
+    "tasks": 15,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "No deliveries on Thu (from correction cor-a94f07eb)"
+    },
+    {
+     "week": 1,
+     "what": "activated",
+     "detail": "replay: 3 of 3 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-49",
+   "customer": "cus-0deaabae",
+   "rule": "Merge CUS and DOC into \"Customs & docs\"",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-24ce10f0",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-5a1cba73",
+     "week": 2
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 22,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Merge CUS and DOC into \"Customs & docs\" (from correction cor-24ce10f0)"
+    },
+    {
+     "week": 2,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-186",
+   "customer": "cus-0deaabae",
+   "rule": "No deliveries on Thu at DC Duisburg",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-dea553e2",
+     "week": 1
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 12,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0deaabae",
+     "consignee": "DC Duisburg"
+    }
+   },
+   "log": [
+    {
+     "week": 1,
+     "what": "proposed",
+     "detail": "No deliveries on Thu at DC Duisburg (from correction cor-dea553e2)"
+    }
+   ]
+  },
+  {
+   "id": "rule-187",
+   "customer": "cus-0deaabae",
+   "rule": "Invoices only on Tue for truck",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-fa3b5b5e",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 3,
+    "breaks": 0,
+    "tasks": 5,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0deaabae",
+     "mode": "truck"
+    }
+   },
+   "log": [
+    {
+     "week": 1,
+     "what": "proposed",
+     "detail": "Invoices only on Tue for truck (from correction cor-40060fc6)"
+    },
+    {
+     "week": 1,
+     "what": "activated",
+     "detail": "narrowed scope; replay 3 of 3"
+    }
+   ]
+  },
+  {
+   "id": "rule-188",
+   "customer": "cus-0deaabae",
+   "rule": "Invoices only on Fri",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-179128c3",
+     "week": 1
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 6,
+    "tasks": 19,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 1,
+     "what": "proposed",
+     "detail": "Invoices only on Fri (from correction cor-179128c3)"
+    }
+   ]
+  },
+  {
+   "id": "rule-226",
+   "customer": "cus-51b415e2",
+   "rule": "Hold invoices without a PO number",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-e40f23e4",
+     "week": 2
+    },
+    {
+     "type": "correction",
+     "id": "cor-e38e242d",
+     "week": 3
+    },
+    {
+     "type": "correction",
+     "id": "cor-2cb1211a",
+     "week": 3
+    }
+   ],
+   "replay": {
+    "explains": 3,
+    "breaks": 0,
+    "tasks": 17,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-51b415e2"
+    }
+   },
+   "log": [
+    {
+     "week": 2,
+     "what": "proposed",
+     "detail": "Hold invoices without a PO number (from correction cor-e40f23e4)"
+    },
+    {
+     "week": 3,
+     "what": "activated",
+     "detail": "replay: 3 of 3 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-319",
+   "customer": "cus-51b415e2",
+   "rule": "No deliveries on Tue",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-d002d05c",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-d7938327",
+     "week": 10
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 3,
+    "tasks": 17,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-51b415e2"
+    }
+   },
+   "log": [
+    {
+     "week": 5,
+     "what": "proposed",
+     "detail": "No deliveries on Tue (from correction cor-d002d05c)"
+    }
+   ]
+  },
+  {
+   "id": "rule-320",
+   "customer": "cus-0002ec61",
+   "rule": "Call CUS \"Customs brokerage\"",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-57b45442",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-fa069751",
+     "week": 6
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 18,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61"
+    }
+   },
+   "log": [
+    {
+     "week": 5,
+     "what": "proposed",
+     "detail": "Call CUS \"Customs brokerage\" (from correction cor-57b45442)"
+    },
+    {
+     "week": 6,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-321",
+   "customer": "cus-0002ec61",
+   "rule": "Invoices only on Mon",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-9c932533",
+     "week": 5
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 11,
+    "tasks": 14,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-0002ec61"
+    }
+   },
+   "log": [
+    {
+     "week": 5,
+     "what": "proposed",
+     "detail": "Invoices only on Mon (from correction cor-9c932533)"
+    }
+   ]
+  },
+  {
+   "id": "rule-323",
+   "customer": "cus-0deaabae",
+   "rule": "Invoices only on Thu",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-cc15f09c",
+     "week": 5
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 7,
+    "tasks": 19,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 5,
+     "what": "proposed",
+     "detail": "Invoices only on Thu (from correction cor-cc15f09c)"
+    }
+   ]
+  },
+  {
+   "id": "rule-347",
+   "customer": "cus-0deaabae",
+   "rule": "Invoices only on Wed",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-76a2bdcb",
+     "week": 6
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 5,
+    "tasks": 19,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 6,
+     "what": "proposed",
+     "detail": "Invoices only on Wed (from correction cor-76a2bdcb)"
+    }
+   ]
+  },
+  {
+   "id": "rule-383",
+   "customer": "cus-51b415e2",
+   "rule": "Deliveries only 7:00–11:00",
+   "status": "rejected",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-db905745",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-e688b5b5",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-65a50235",
+     "week": 8
+    },
+    {
+     "type": "correction",
+     "id": "cor-77d3272b",
+     "week": 8
+    },
+    {
+     "type": "correction",
+     "id": "cor-85bdcd20",
+     "week": 8
+    }
+   ],
+   "replay": {
+    "explains": 6,
+    "breaks": 8,
+    "tasks": 24,
+    "precision": 0.42857142857142855,
+    "scope": {
+     "customer": "cus-51b415e2"
+    }
+   },
+   "log": [
+    {
+     "week": 7,
+     "what": "proposed",
+     "detail": "Deliveries only 7:00–11:00 (from correction cor-db905745)"
+    },
+    {
+     "week": 8,
+     "what": "narrowed",
+     "detail": "Deliveries only 7:00–11:00 at WH Rotterdam"
+    }
+   ]
+  },
+  {
+   "id": "rule-417",
+   "customer": "cus-51b415e2",
+   "rule": "Deliveries only 7:00–11:00 at WH Rotterdam",
+   "status": "retired",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-db905745",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-e688b5b5",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-65a50235",
+     "week": 8
+    },
+    {
+     "type": "correction",
+     "id": "cor-77d3272b",
+     "week": 8
+    },
+    {
+     "type": "correction",
+     "id": "cor-85bdcd20",
+     "week": 8
+    }
+   ],
+   "replay": {
+    "explains": 6,
+    "breaks": 0,
+    "tasks": 12,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-51b415e2",
+     "consignee": "WH Rotterdam"
+    }
+   },
+   "log": [
+    {
+     "week": 8,
+     "what": "proposed",
+     "detail": "Deliveries only 7:00–11:00 at WH Rotterdam (from correction cor-2fa1b07e)"
+    },
+    {
+     "week": 8,
+     "what": "activated",
+     "detail": "narrowed scope; replay 6 of 6"
+    },
+    {
+     "week": 10,
+     "what": "retired",
+     "detail": "operators undid it 2 times in 2 weeks"
+    }
+   ]
+  },
+  {
+   "id": "rule-418",
+   "customer": "cus-0002ec61",
+   "rule": "No deliveries on Fri at DC Duisburg",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-fe617759",
+     "week": 8
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 14,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61",
+     "consignee": "DC Duisburg"
+    }
+   },
+   "log": [
+    {
+     "week": 8,
+     "what": "proposed",
+     "detail": "No deliveries on Fri at DC Duisburg (from correction cor-fe617759)"
+    }
+   ]
+  },
+  {
+   "id": "rule-419",
+   "customer": "cus-0002ec61",
+   "rule": "No deliveries on Thu at DC Duisburg",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-fa2344fb",
+     "week": 8
+    },
+    {
+     "type": "correction",
+     "id": "cor-645c7a08",
+     "week": 8
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 14,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0002ec61",
+     "consignee": "DC Duisburg"
+    }
+   },
+   "log": [
+    {
+     "week": 8,
+     "what": "proposed",
+     "detail": "No deliveries on Thu at DC Duisburg (from correction cor-fa2344fb)"
+    }
+   ]
+  },
+  {
+   "id": "rule-451",
+   "customer": "cus-51b415e2",
+   "rule": "Deliveries only 9:00–13:00 at WH Rotterdam",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-9d3adf7d",
+     "week": 9
+    },
+    {
+     "type": "correction",
+     "id": "cor-334240ca",
+     "week": 9
+    },
+    {
+     "type": "correction",
+     "id": "cor-d073e31e",
+     "week": 10
+    }
+   ],
+   "replay": {
+    "explains": 4,
+    "breaks": 0,
+    "tasks": 8,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-51b415e2",
+     "consignee": "WH Rotterdam"
+    }
+   },
+   "log": [
+    {
+     "week": 9,
+     "what": "proposed",
+     "detail": "Deliveries only 9:00–13:00 at WH Rotterdam (from email eml-9d3adf7d)"
+    },
+    {
+     "week": 11,
+     "what": "activated",
+     "detail": "replay: 4 of 4 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-452",
+   "customer": "cus-51b415e2",
+   "rule": "No deliveries on Sat",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-e192a308",
+     "week": 9
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 17,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-51b415e2"
+    }
+   },
+   "log": [
+    {
+     "week": 9,
+     "what": "proposed",
+     "detail": "No deliveries on Sat (from correction cor-e192a308)"
+    }
+   ]
+  },
+  {
+   "id": "rule-476",
+   "customer": "cus-0deaabae",
+   "rule": "No deliveries on Fri at DC Duisburg",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-1688c4ec",
+     "week": 10
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 12,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-0deaabae",
+     "consignee": "DC Duisburg"
+    }
+   },
+   "log": [
+    {
+     "week": 10,
+     "what": "proposed",
+     "detail": "No deliveries on Fri at DC Duisburg (from correction cor-1688c4ec)"
+    },
+    {
+     "week": 11,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-488",
+   "customer": "cus-51b415e2",
+   "rule": "Deliveries only 9:00–13:00",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-d0cea875",
+     "week": 11
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 8,
+    "tasks": 17,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-51b415e2"
+    }
+   },
+   "log": [
+    {
+     "week": 11,
+     "what": "proposed",
+     "detail": "Deliveries only 9:00–13:00 (from correction cor-d0cea875)"
+    }
+   ]
+  },
+  {
+   "id": "rule-489",
+   "customer": "cus-51b415e2",
+   "rule": "Deliveries only 10:00–14:00",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-fbe64da0",
+     "week": 11
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 8,
+    "tasks": 17,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-51b415e2"
+    }
+   },
+   "log": [
+    {
+     "week": 11,
+     "what": "proposed",
+     "detail": "Deliveries only 10:00–14:00 (from correction cor-fbe64da0)"
+    }
+   ]
+  },
+  {
+   "id": "rule-491",
+   "customer": "cus-0deaabae",
+   "rule": "No deliveries on Fri",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-3c8e012b",
+     "week": 11
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 2,
+    "tasks": 19,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-0deaabae"
+    }
+   },
+   "log": [
+    {
+     "week": 11,
+     "what": "proposed",
+     "detail": "No deliveries on Fri (from correction cor-3c8e012b)"
+    }
+   ]
+  }
+ ],
+ "customerNames": {
+  "cus-51b415e2": "Kestrel Living",
+  "cus-0002ec61": "Fjord Living",
+  "cus-0deaabae": "Pebble Living"
+ },
+ "derived": {
+  "edit_cut_vs_no_memory": 0.7618,
+  "hours_cut_vs_no_memory": 0.5629,
+  "edit_cut_vs_manual": 0.6795,
+  "harm_ratio_no_replay": 19.7895,
+  "harm_ratio_notes": 24.6316,
+  "harm_ratio_no_staleness": 1.8421,
+  "errors_cut_vs_no_memory": 0.6498
+ },
+ "claims": [
+  {
+   "id": "operators_edit_far_less",
+   "text": "In the last four weeks the platform needs at least 60% fewer operator edits per 100 tasks, and at least 45% fewer operator hours, than an agent with no memory.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.edit_cut_vs_no_memory",
+     "op": ">=",
+     "lhs": 0.7618,
+     "rhs": 0.6,
+     "ok": true
+    },
+    {
+     "path": "derived.hours_cut_vs_no_memory",
+     "op": ">=",
+     "lhs": 0.5629,
+     "rhs": 0.45,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "learning_beats_configuring_by_hand",
+   "text": "In the last four weeks the platform needs at least 50% fewer edits per 100 tasks than people configuring rules from customers' emails.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.edit_cut_vs_manual",
+     "op": ">=",
+     "lhs": 0.6795,
+     "rhs": 0.5,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "fewer_mistakes_reach_customers",
+   "text": "At least 50% fewer outputs that break a customer's rule reach the customer than with no memory.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.errors_cut_vs_no_memory",
+     "op": ">=",
+     "lhs": 0.6498,
+     "rhs": 0.5,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "replay_stops_wrong_rules",
+   "text": "Activating every proposed rule on first evidence makes at least 10 times as many outputs wrong that would have been right with no memory.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.harm_ratio_no_replay",
+     "op": ">=",
+     "lhs": 19.7895,
+     "rhs": 10,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "notes_in_a_prompt_are_not_memory",
+   "text": "Free-text notes in the agent's prompt make at least 10 times the platform's harm and, in the last four weeks, at least 1.3 times its edits.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.harm_ratio_notes",
+     "op": ">=",
+     "lhs": 24.6316,
+     "rhs": 10,
+     "ok": true
+    },
+    {
+     "path": "late.notes_memory.edits_per_100",
+     "op": ">=",
+     "lhs": 41.6828,
+     "rhs": 22.442,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "stale_rules_are_retired",
+   "text": "Without retiring rules operators keep undoing, harm is at least 1.5 times the platform's.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.harm_ratio_no_staleness",
+     "op": ">=",
+     "lhs": 1.8421,
+     "rhs": 1.5,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "rules_are_learned_within_a_week",
+   "text": "Of the rules that mattered at least three times, the platform learns at least 75%, with a median of at most one week from the rule's start.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.platform.never_learned",
+     "op": "<=",
+     "lhs": 43,
+     "rhs": 57.75,
+     "ok": true
+    },
+    {
+     "path": "designs.platform.learn_weeks_median",
+     "op": "<=",
+     "lhs": 1,
+     "rhs": 1,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "limit_scope_narrowing_barely_matters",
+   "text": "Limit: narrowing a rule's scope when replay fails changes edits by less than 10%; enough proposals come with the right scope.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "late.learn_no_scope.edits_per_100",
+     "op": "<=",
+     "lhs": 18.5687,
+     "rhs": 18.9894,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "limit_rare_rules_go_unlearned",
+   "text": "Limit: at least 10% of the rules that mattered are never learned, mostly rare ones that need two corrections.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.platform.never_learned",
+     "op": ">=",
+     "lhs": 43,
+     "rhs": 23.1,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "limit_the_first_week_has_no_memory",
+   "text": "Limit: in the first week the platform needs at least 90% of the edits of no memory; it learns from corrections, so someone has to make them.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "weeks_by_design.platform.0.edits_per_100",
+     "op": ">=",
+     "lhs": 54.2969,
+     "rhs": 48.8672,
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "held": 10,
+ "total": 10
+}

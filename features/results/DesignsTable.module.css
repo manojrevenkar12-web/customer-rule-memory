@@ -1,0 +1,7 @@
+.wrap { overflow-x: auto; background: var(--c-sheet); border: 1px solid var(--c-rule); border-radius: var(--r-md); margin-top: var(--sp-5); }
+.wrap table { min-width: 820px; }
+.wrap th { position: sticky; top: 0; background: var(--c-sheet); }
+.name { display: block; font-weight: 600; }
+.note { display: block; font-size: var(--s-xs); color: var(--c-inkSoft); max-width: 46ch; margin-top: 2px; }
+.lead td { background: var(--c-signalWash); }
+.lead .name { color: var(--c-signal); }

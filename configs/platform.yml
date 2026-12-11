@@ -1,0 +1,19 @@
+lead: platform
+model: sonnet-sim
+designs:
+  no_memory:            {memory: none}
+  manual_config:        {memory: manual}
+  notes_memory:         {memory: notes}
+  learn_no_replay:      {memory: rules, replay: false, scope_refine: true, staleness: true}
+  learn_no_scope:       {memory: rules, replay: true, scope_refine: false, staleness: true}
+  learn_no_staleness:   {memory: rules, replay: true, scope_refine: true, staleness: false}
+  platform:             {memory: rules, replay: true, scope_refine: true, staleness: true}
+
+replay:
+  weeks: 3                 # replay a candidate against the customer's accepted outputs of the last weeks
+  min_explains: 2          # past corrections it must explain (an email counts as a statement, not evidence)
+  min_precision: 0.9       # of the past outputs it would change, the share it changes into what operators accepted
+staleness:
+  overrides: 2             # operators undoing what a rule did, within the window, retire it
+  window_weeks: 2
+reproduction: {rel: 0.02, abs: 0.002}
