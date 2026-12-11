@@ -1,0 +1,168 @@
+{
+ "split": "heldout",
+ "held": 8,
+ "total": 10,
+ "claims": [
+  {
+   "id": "operators_edit_far_less",
+   "text": "In the last four weeks the platform needs at least 60% fewer operator edits per 100 tasks, and at least 45% fewer operator hours, than an agent with no memory.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.edit_cut_vs_no_memory",
+     "op": ">=",
+     "lhs": 0.7851,
+     "rhs": 0.6,
+     "ok": true
+    },
+    {
+     "path": "derived.hours_cut_vs_no_memory",
+     "op": ">=",
+     "lhs": 0.5662,
+     "rhs": 0.45,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "learning_beats_configuring_by_hand",
+   "text": "In the last four weeks the platform needs at least 50% fewer edits per 100 tasks than people configuring rules from customers' emails.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.edit_cut_vs_manual",
+     "op": ">=",
+     "lhs": 0.7074,
+     "rhs": 0.5,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "fewer_mistakes_reach_customers",
+   "text": "At least 50% fewer outputs that break a customer's rule reach the customer than with no memory.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.errors_cut_vs_no_memory",
+     "op": ">=",
+     "lhs": 0.687,
+     "rhs": 0.5,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "replay_stops_wrong_rules",
+   "text": "Activating every proposed rule on first evidence makes at least 10 times as many outputs wrong that would have been right with no memory.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.harm_ratio_no_replay",
+     "op": ">=",
+     "lhs": 82.5,
+     "rhs": 10,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "notes_in_a_prompt_are_not_memory",
+   "text": "Free-text notes in the agent's prompt make at least 10 times the platform's harm and, in the last four weeks, at least 1.3 times its edits.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "derived.harm_ratio_notes",
+     "op": ">=",
+     "lhs": 103.75,
+     "rhs": 10,
+     "ok": true
+    },
+    {
+     "path": "late.notes_memory.edits_per_100",
+     "op": ">=",
+     "lhs": 35.1711,
+     "rhs": 18.3508,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "stale_rules_are_retired",
+   "text": "Without retiring rules operators keep undoing, harm is at least 1.5 times the platform's.",
+   "holds": false,
+   "checks": [
+    {
+     "path": "derived.harm_ratio_no_staleness",
+     "op": ">=",
+     "lhs": 1,
+     "rhs": 1.5,
+     "ok": false
+    }
+   ]
+  },
+  {
+   "id": "rules_are_learned_within_a_week",
+   "text": "Of the rules that mattered at least three times, the platform learns at least 75%, with a median of at most one week from the rule's start.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.platform.never_learned",
+     "op": "<=",
+     "lhs": 38,
+     "rhs": 53.25,
+     "ok": true
+    },
+    {
+     "path": "designs.platform.learn_weeks_median",
+     "op": "<=",
+     "lhs": 1,
+     "rhs": 1,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "limit_scope_narrowing_barely_matters",
+   "text": "Limit: narrowing a rule's scope when replay fails changes edits by less than 10%; enough proposals come with the right scope.",
+   "holds": false,
+   "checks": [
+    {
+     "path": "late.learn_no_scope.edits_per_100",
+     "op": "<=",
+     "lhs": 15.7319,
+     "rhs": 15.5276,
+     "ok": false
+    }
+   ]
+  },
+  {
+   "id": "limit_rare_rules_go_unlearned",
+   "text": "Limit: at least 10% of the rules that mattered are never learned, mostly rare ones that need two corrections.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "designs.platform.never_learned",
+     "op": ">=",
+     "lhs": 38,
+     "rhs": 21.3,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "limit_the_first_week_has_no_memory",
+   "text": "Limit: in the first week the platform needs at least 90% of the edits of no memory; it learns from corrections, so someone has to make them.",
+   "holds": true,
+   "checks": [
+    {
+     "path": "weeks_by_design.platform.0.edits_per_100",
+     "op": ">=",
+     "lhs": 47.6285,
+     "rhs": 42.8657,
+     "ok": true
+    }
+   ]
+  }
+ ]
+}

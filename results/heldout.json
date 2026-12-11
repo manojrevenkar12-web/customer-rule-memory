@@ -1,0 +1,2051 @@
+{
+ "split": "heldout",
+ "weeks": 12,
+ "customers": 80,
+ "seconds": 2.8,
+ "designs": {
+  "no_memory": {
+   "tasks": 6272,
+   "right_first_time": 0.5356,
+   "edits": 3622,
+   "edits_per_100": 57.7487,
+   "operator_hours": 369.8333,
+   "customer_errors": 262,
+   "harm": 0,
+   "learn_weeks_median": null,
+   "never_learned": null,
+   "truth_rules": 213,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 0,
+   "statuses": {}
+  },
+  "manual_config": {
+   "tasks": 6272,
+   "right_first_time": 0.6247,
+   "edits": 2824,
+   "edits_per_100": 45.0255,
+   "operator_hours": 311.5833,
+   "customer_errors": 205,
+   "harm": 0,
+   "learn_weeks_median": null,
+   "never_learned": null,
+   "truth_rules": 213,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 0,
+   "statuses": {}
+  },
+  "notes_memory": {
+   "tasks": 6272,
+   "right_first_time": 0.7384,
+   "edits": 1762,
+   "edits_per_100": 28.0931,
+   "operator_hours": 214.6,
+   "customer_errors": 125,
+   "harm": 415,
+   "learn_weeks_median": null,
+   "never_learned": null,
+   "truth_rules": 213,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 0,
+   "statuses": {}
+  },
+  "learn_no_replay": {
+   "tasks": 6272,
+   "right_first_time": 0.7868,
+   "edits": 1404,
+   "edits_per_100": 22.3852,
+   "operator_hours": 180.5,
+   "customer_errors": 106,
+   "harm": 330,
+   "learn_weeks_median": 0,
+   "never_learned": 13,
+   "truth_rules": 213,
+   "conflicts_resolved": 98,
+   "wrong_rules_active": 126,
+   "statuses": {
+    "active": 317,
+    "superseded": 98,
+    "retired": 155
+   }
+  },
+  "learn_no_scope": {
+   "tasks": 6272,
+   "right_first_time": 0.8184,
+   "edits": 1275,
+   "edits_per_100": 20.3284,
+   "operator_hours": 201.2667,
+   "customer_errors": 87,
+   "harm": 4,
+   "learn_weeks_median": 1,
+   "never_learned": 37,
+   "truth_rules": 213,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 17,
+   "statuses": {
+    "active": 189,
+    "candidate": 199,
+    "retired": 10
+   }
+  },
+  "learn_no_staleness": {
+   "tasks": 6272,
+   "right_first_time": 0.8356,
+   "edits": 1166,
+   "edits_per_100": 18.5906,
+   "operator_hours": 190.1,
+   "customer_errors": 81,
+   "harm": 4,
+   "learn_weeks_median": 1,
+   "never_learned": 37,
+   "truth_rules": 213,
+   "conflicts_resolved": 3,
+   "wrong_rules_active": 43,
+   "statuses": {
+    "active": 223,
+    "candidate": 180,
+    "rejected": 11,
+    "superseded": 3,
+    "retired": 4
+   }
+  },
+  "platform": {
+   "tasks": 6272,
+   "right_first_time": 0.8307,
+   "edits": 1200,
+   "edits_per_100": 19.1327,
+   "operator_hours": 193.9,
+   "customer_errors": 82,
+   "harm": 4,
+   "learn_weeks_median": 1,
+   "never_learned": 38,
+   "truth_rules": 213,
+   "conflicts_resolved": 0,
+   "wrong_rules_active": 41,
+   "statuses": {
+    "active": 216,
+    "candidate": 188,
+    "rejected": 11,
+    "retired": 8
+   }
+  }
+ },
+ "late": {
+  "no_memory": {
+   "tasks": 2104,
+   "right_first_time": 0.4781,
+   "edits": 1382,
+   "edits_per_100": 65.6844,
+   "operator_hours": 133.15,
+   "customer_errors": 109,
+   "harm": 0
+  },
+  "manual_config": {
+   "tasks": 2104,
+   "right_first_time": 0.5946,
+   "edits": 1015,
+   "edits_per_100": 48.2414,
+   "operator_hours": 107.75,
+   "customer_errors": 80,
+   "harm": 0
+  },
+  "notes_memory": {
+   "tasks": 2104,
+   "right_first_time": 0.6683,
+   "edits": 740,
+   "edits_per_100": 35.1711,
+   "operator_hours": 77.8333,
+   "customer_errors": 57,
+   "harm": 238
+  },
+  "learn_no_replay": {
+   "tasks": 2104,
+   "right_first_time": 0.7552,
+   "edits": 505,
+   "edits_per_100": 24.0019,
+   "operator_hours": 57.0667,
+   "customer_errors": 43,
+   "harm": 165
+  },
+  "learn_no_scope": {
+   "tasks": 2104,
+   "right_first_time": 0.8541,
+   "edits": 331,
+   "edits_per_100": 15.7319,
+   "operator_hours": 61.6333,
+   "customer_errors": 31,
+   "harm": 3
+  },
+  "learn_no_staleness": {
+   "tasks": 2104,
+   "right_first_time": 0.8812,
+   "edits": 274,
+   "edits_per_100": 13.0228,
+   "operator_hours": 55,
+   "customer_errors": 28,
+   "harm": 3
+  },
+  "platform": {
+   "tasks": 2104,
+   "right_first_time": 0.8707,
+   "edits": 297,
+   "edits_per_100": 14.116,
+   "operator_hours": 57.7667,
+   "customer_errors": 29,
+   "harm": 3
+  }
+ },
+ "weeks_by_design": {
+  "no_memory": [
+   {
+    "tasks": 506,
+    "right_first_time": 0.6067,
+    "edits": 241,
+    "edits_per_100": 47.6285,
+    "operator_hours": 27.7833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   {
+    "tasks": 533,
+    "right_first_time": 0.6079,
+    "edits": 250,
+    "edits_per_100": 46.9043,
+    "operator_hours": 28.4167,
+    "customer_errors": 13,
+    "harm": 0
+   },
+   {
+    "tasks": 520,
+    "right_first_time": 0.5885,
+    "edits": 251,
+    "edits_per_100": 48.2692,
+    "operator_hours": 27.5667,
+    "customer_errors": 20,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.5549,
+    "edits": 280,
+    "edits_per_100": 53.9499,
+    "operator_hours": 29.7167,
+    "customer_errors": 21,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.5588,
+    "edits": 298,
+    "edits_per_100": 57.4181,
+    "operator_hours": 31.15,
+    "customer_errors": 17,
+    "harm": 0
+   },
+   {
+    "tasks": 551,
+    "right_first_time": 0.5481,
+    "edits": 300,
+    "edits_per_100": 54.4465,
+    "operator_hours": 30.6667,
+    "customer_errors": 28,
+    "harm": 0
+   },
+   {
+    "tasks": 499,
+    "right_first_time": 0.5371,
+    "edits": 297,
+    "edits_per_100": 59.519,
+    "operator_hours": 29.1333,
+    "customer_errors": 10,
+    "harm": 0
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.5144,
+    "edits": 323,
+    "edits_per_100": 61.9962,
+    "operator_hours": 32.25,
+    "customer_errors": 26,
+    "harm": 0
+   },
+   {
+    "tasks": 523,
+    "right_first_time": 0.4665,
+    "edits": 359,
+    "edits_per_100": 68.6424,
+    "operator_hours": 34.2333,
+    "customer_errors": 29,
+    "harm": 0
+   },
+   {
+    "tasks": 502,
+    "right_first_time": 0.4701,
+    "edits": 331,
+    "edits_per_100": 65.9363,
+    "operator_hours": 32.2667,
+    "customer_errors": 30,
+    "harm": 0
+   },
+   {
+    "tasks": 558,
+    "right_first_time": 0.4749,
+    "edits": 363,
+    "edits_per_100": 65.0538,
+    "operator_hours": 34.9,
+    "customer_errors": 34,
+    "harm": 0
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.501,
+    "edits": 329,
+    "edits_per_100": 63.1478,
+    "operator_hours": 31.75,
+    "customer_errors": 16,
+    "harm": 0
+   }
+  ],
+  "manual_config": [
+   {
+    "tasks": 506,
+    "right_first_time": 0.6067,
+    "edits": 241,
+    "edits_per_100": 47.6285,
+    "operator_hours": 27.7833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   {
+    "tasks": 533,
+    "right_first_time": 0.6698,
+    "edits": 204,
+    "edits_per_100": 38.2739,
+    "operator_hours": 24,
+    "customer_errors": 11,
+    "harm": 0
+   },
+   {
+    "tasks": 520,
+    "right_first_time": 0.65,
+    "edits": 213,
+    "edits_per_100": 40.9615,
+    "operator_hours": 24.4,
+    "customer_errors": 16,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.6513,
+    "edits": 213,
+    "edits_per_100": 41.0405,
+    "operator_hours": 24.3833,
+    "customer_errors": 16,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.6378,
+    "edits": 236,
+    "edits_per_100": 45.4721,
+    "operator_hours": 26.4333,
+    "customer_errors": 17,
+    "harm": 0
+   },
+   {
+    "tasks": 551,
+    "right_first_time": 0.6443,
+    "edits": 234,
+    "edits_per_100": 42.4682,
+    "operator_hours": 25.95,
+    "customer_errors": 22,
+    "harm": 0
+   },
+   {
+    "tasks": 499,
+    "right_first_time": 0.6513,
+    "edits": 221,
+    "edits_per_100": 44.2886,
+    "operator_hours": 23.9333,
+    "customer_errors": 7,
+    "harm": 0
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.6065,
+    "edits": 247,
+    "edits_per_100": 47.4088,
+    "operator_hours": 26.95,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   {
+    "tasks": 523,
+    "right_first_time": 0.5851,
+    "edits": 264,
+    "edits_per_100": 50.478,
+    "operator_hours": 27.7333,
+    "customer_errors": 25,
+    "harm": 0
+   },
+   {
+    "tasks": 502,
+    "right_first_time": 0.5956,
+    "edits": 238,
+    "edits_per_100": 47.4104,
+    "operator_hours": 25.65,
+    "customer_errors": 19,
+    "harm": 0
+   },
+   {
+    "tasks": 558,
+    "right_first_time": 0.5824,
+    "edits": 269,
+    "edits_per_100": 48.2079,
+    "operator_hours": 28.3167,
+    "customer_errors": 26,
+    "harm": 0
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.6161,
+    "edits": 244,
+    "edits_per_100": 46.833,
+    "operator_hours": 26.05,
+    "customer_errors": 10,
+    "harm": 0
+   }
+  ],
+  "notes_memory": [
+   {
+    "tasks": 506,
+    "right_first_time": 0.749,
+    "edits": 133,
+    "edits_per_100": 26.2846,
+    "operator_hours": 18.7333,
+    "customer_errors": 10,
+    "harm": 2
+   },
+   {
+    "tasks": 533,
+    "right_first_time": 0.8386,
+    "edits": 91,
+    "edits_per_100": 17.0732,
+    "operator_hours": 15.4667,
+    "customer_errors": 7,
+    "harm": 6
+   },
+   {
+    "tasks": 520,
+    "right_first_time": 0.7981,
+    "edits": 108,
+    "edits_per_100": 20.7692,
+    "operator_hours": 15.8333,
+    "customer_errors": 13,
+    "harm": 14
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.8247,
+    "edits": 100,
+    "edits_per_100": 19.2678,
+    "operator_hours": 15.1667,
+    "customer_errors": 6,
+    "harm": 17
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.7784,
+    "edits": 129,
+    "edits_per_100": 24.8555,
+    "operator_hours": 17.1,
+    "customer_errors": 4,
+    "harm": 31
+   },
+   {
+    "tasks": 551,
+    "right_first_time": 0.7495,
+    "edits": 145,
+    "edits_per_100": 26.3158,
+    "operator_hours": 17.8333,
+    "customer_errors": 16,
+    "harm": 25
+   },
+   {
+    "tasks": 499,
+    "right_first_time": 0.7335,
+    "edits": 151,
+    "edits_per_100": 30.2605,
+    "operator_hours": 17.3333,
+    "customer_errors": 5,
+    "harm": 40
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.7159,
+    "edits": 165,
+    "edits_per_100": 31.6699,
+    "operator_hours": 19.3,
+    "customer_errors": 7,
+    "harm": 42
+   },
+   {
+    "tasks": 523,
+    "right_first_time": 0.6979,
+    "edits": 173,
+    "edits_per_100": 33.0784,
+    "operator_hours": 19.2333,
+    "customer_errors": 17,
+    "harm": 44
+   },
+   {
+    "tasks": 502,
+    "right_first_time": 0.6653,
+    "edits": 173,
+    "edits_per_100": 34.4622,
+    "operator_hours": 18.2833,
+    "customer_errors": 13,
+    "harm": 58
+   },
+   {
+    "tasks": 558,
+    "right_first_time": 0.647,
+    "edits": 195,
+    "edits_per_100": 34.9462,
+    "operator_hours": 20.5833,
+    "customer_errors": 16,
+    "harm": 70
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.6641,
+    "edits": 199,
+    "edits_per_100": 38.1958,
+    "operator_hours": 19.7333,
+    "customer_errors": 11,
+    "harm": 66
+   }
+  ],
+  "learn_no_replay": [
+   {
+    "tasks": 506,
+    "right_first_time": 0.6067,
+    "edits": 241,
+    "edits_per_100": 47.6285,
+    "operator_hours": 27.7833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   {
+    "tasks": 533,
+    "right_first_time": 0.8949,
+    "edits": 59,
+    "edits_per_100": 11.0694,
+    "operator_hours": 12.6,
+    "customer_errors": 6,
+    "harm": 8
+   },
+   {
+    "tasks": 520,
+    "right_first_time": 0.8596,
+    "edits": 75,
+    "edits_per_100": 14.4231,
+    "operator_hours": 13.1167,
+    "customer_errors": 7,
+    "harm": 10
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.8536,
+    "edits": 92,
+    "edits_per_100": 17.7264,
+    "operator_hours": 14,
+    "customer_errors": 3,
+    "harm": 11
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.8189,
+    "edits": 100,
+    "edits_per_100": 19.2678,
+    "operator_hours": 13.6167,
+    "customer_errors": 6,
+    "harm": 31
+   },
+   {
+    "tasks": 551,
+    "right_first_time": 0.833,
+    "edits": 91,
+    "edits_per_100": 16.5154,
+    "operator_hours": 13.65,
+    "customer_errors": 13,
+    "harm": 20
+   },
+   {
+    "tasks": 499,
+    "right_first_time": 0.7976,
+    "edits": 106,
+    "edits_per_100": 21.2425,
+    "operator_hours": 13.2667,
+    "customer_errors": 3,
+    "harm": 42
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.7486,
+    "edits": 135,
+    "edits_per_100": 25.9117,
+    "operator_hours": 15.4,
+    "customer_errors": 7,
+    "harm": 43
+   },
+   {
+    "tasks": 523,
+    "right_first_time": 0.7725,
+    "edits": 122,
+    "edits_per_100": 23.327,
+    "operator_hours": 14.6667,
+    "customer_errors": 9,
+    "harm": 31
+   },
+   {
+    "tasks": 502,
+    "right_first_time": 0.7749,
+    "edits": 111,
+    "edits_per_100": 22.1116,
+    "operator_hours": 13.2167,
+    "customer_errors": 9,
+    "harm": 41
+   },
+   {
+    "tasks": 558,
+    "right_first_time": 0.7222,
+    "edits": 140,
+    "edits_per_100": 25.0896,
+    "operator_hours": 15.1667,
+    "customer_errors": 19,
+    "harm": 47
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.7543,
+    "edits": 132,
+    "edits_per_100": 25.3359,
+    "operator_hours": 14.0167,
+    "customer_errors": 6,
+    "harm": 46
+   }
+  ],
+  "learn_no_scope": [
+   {
+    "tasks": 506,
+    "right_first_time": 0.6067,
+    "edits": 241,
+    "edits_per_100": 47.6285,
+    "operator_hours": 27.7833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   {
+    "tasks": 533,
+    "right_first_time": 0.8105,
+    "edits": 108,
+    "edits_per_100": 20.2627,
+    "operator_hours": 16.9333,
+    "customer_errors": 6,
+    "harm": 0
+   },
+   {
+    "tasks": 520,
+    "right_first_time": 0.825,
+    "edits": 97,
+    "edits_per_100": 18.6538,
+    "operator_hours": 15.8833,
+    "customer_errors": 8,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.7746,
+    "edits": 126,
+    "edits_per_100": 24.2775,
+    "operator_hours": 18.0167,
+    "customer_errors": 6,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.8227,
+    "edits": 104,
+    "edits_per_100": 20.0385,
+    "operator_hours": 16.4833,
+    "customer_errors": 7,
+    "harm": 0
+   },
+   {
+    "tasks": 551,
+    "right_first_time": 0.8367,
+    "edits": 100,
+    "edits_per_100": 18.1488,
+    "operator_hours": 15.7333,
+    "customer_errors": 8,
+    "harm": 1
+   },
+   {
+    "tasks": 499,
+    "right_first_time": 0.8798,
+    "edits": 73,
+    "edits_per_100": 14.6293,
+    "operator_hours": 13.3333,
+    "customer_errors": 0,
+    "harm": 0
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.8426,
+    "edits": 95,
+    "edits_per_100": 18.2342,
+    "operator_hours": 15.4667,
+    "customer_errors": 3,
+    "harm": 0
+   },
+   {
+    "tasks": 523,
+    "right_first_time": 0.826,
+    "edits": 99,
+    "edits_per_100": 18.9293,
+    "operator_hours": 16.1667,
+    "customer_errors": 11,
+    "harm": 0
+   },
+   {
+    "tasks": 502,
+    "right_first_time": 0.8247,
+    "edits": 87,
+    "edits_per_100": 17.3307,
+    "operator_hours": 15.35,
+    "customer_errors": 10,
+    "harm": 0
+   },
+   {
+    "tasks": 558,
+    "right_first_time": 0.8763,
+    "edits": 70,
+    "edits_per_100": 12.5448,
+    "operator_hours": 15.2833,
+    "customer_errors": 8,
+    "harm": 1
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.8868,
+    "edits": 75,
+    "edits_per_100": 14.3954,
+    "operator_hours": 14.8333,
+    "customer_errors": 2,
+    "harm": 2
+   }
+  ],
+  "learn_no_staleness": [
+   {
+    "tasks": 506,
+    "right_first_time": 0.6067,
+    "edits": 241,
+    "edits_per_100": 47.6285,
+    "operator_hours": 27.7833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   {
+    "tasks": 533,
+    "right_first_time": 0.8218,
+    "edits": 103,
+    "edits_per_100": 19.3246,
+    "operator_hours": 16.5,
+    "customer_errors": 6,
+    "harm": 0
+   },
+   {
+    "tasks": 520,
+    "right_first_time": 0.8308,
+    "edits": 93,
+    "edits_per_100": 17.8846,
+    "operator_hours": 15.5333,
+    "customer_errors": 8,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.7919,
+    "edits": 116,
+    "edits_per_100": 22.3507,
+    "operator_hours": 17.2167,
+    "customer_errors": 5,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.8324,
+    "edits": 103,
+    "edits_per_100": 19.8459,
+    "operator_hours": 16.3333,
+    "customer_errors": 7,
+    "harm": 0
+   },
+   {
+    "tasks": 551,
+    "right_first_time": 0.8475,
+    "edits": 91,
+    "edits_per_100": 16.5154,
+    "operator_hours": 14.85,
+    "customer_errors": 8,
+    "harm": 1
+   },
+   {
+    "tasks": 499,
+    "right_first_time": 0.9038,
+    "edits": 61,
+    "edits_per_100": 12.2244,
+    "operator_hours": 12.5,
+    "customer_errors": 0,
+    "harm": 0
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.8618,
+    "edits": 84,
+    "edits_per_100": 16.1228,
+    "operator_hours": 14.3833,
+    "customer_errors": 1,
+    "harm": 0
+   },
+   {
+    "tasks": 523,
+    "right_first_time": 0.8432,
+    "edits": 86,
+    "edits_per_100": 16.4436,
+    "operator_hours": 14.45,
+    "customer_errors": 11,
+    "harm": 0
+   },
+   {
+    "tasks": 502,
+    "right_first_time": 0.8566,
+    "edits": 73,
+    "edits_per_100": 14.5418,
+    "operator_hours": 13.8,
+    "customer_errors": 8,
+    "harm": 0
+   },
+   {
+    "tasks": 558,
+    "right_first_time": 0.9032,
+    "edits": 55,
+    "edits_per_100": 9.8566,
+    "operator_hours": 13.6167,
+    "customer_errors": 8,
+    "harm": 1
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.9194,
+    "edits": 60,
+    "edits_per_100": 11.5163,
+    "operator_hours": 13.1333,
+    "customer_errors": 1,
+    "harm": 2
+   }
+  ],
+  "platform": [
+   {
+    "tasks": 506,
+    "right_first_time": 0.6067,
+    "edits": 241,
+    "edits_per_100": 47.6285,
+    "operator_hours": 27.7833,
+    "customer_errors": 18,
+    "harm": 0
+   },
+   {
+    "tasks": 533,
+    "right_first_time": 0.8218,
+    "edits": 103,
+    "edits_per_100": 19.3246,
+    "operator_hours": 16.5,
+    "customer_errors": 6,
+    "harm": 0
+   },
+   {
+    "tasks": 520,
+    "right_first_time": 0.8308,
+    "edits": 93,
+    "edits_per_100": 17.8846,
+    "operator_hours": 15.5333,
+    "customer_errors": 8,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.79,
+    "edits": 117,
+    "edits_per_100": 22.5434,
+    "operator_hours": 17.3333,
+    "customer_errors": 5,
+    "harm": 0
+   },
+   {
+    "tasks": 519,
+    "right_first_time": 0.8304,
+    "edits": 105,
+    "edits_per_100": 20.2312,
+    "operator_hours": 16.4833,
+    "customer_errors": 7,
+    "harm": 0
+   },
+   {
+    "tasks": 551,
+    "right_first_time": 0.8457,
+    "edits": 93,
+    "edits_per_100": 16.8784,
+    "operator_hours": 15,
+    "customer_errors": 8,
+    "harm": 1
+   },
+   {
+    "tasks": 499,
+    "right_first_time": 0.8998,
+    "edits": 63,
+    "edits_per_100": 12.6253,
+    "operator_hours": 12.65,
+    "customer_errors": 0,
+    "harm": 0
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.8541,
+    "edits": 88,
+    "edits_per_100": 16.8906,
+    "operator_hours": 14.85,
+    "customer_errors": 1,
+    "harm": 0
+   },
+   {
+    "tasks": 523,
+    "right_first_time": 0.8375,
+    "edits": 91,
+    "edits_per_100": 17.3996,
+    "operator_hours": 15.1167,
+    "customer_errors": 11,
+    "harm": 0
+   },
+   {
+    "tasks": 502,
+    "right_first_time": 0.8446,
+    "edits": 79,
+    "edits_per_100": 15.7371,
+    "operator_hours": 14.5,
+    "customer_errors": 8,
+    "harm": 0
+   },
+   {
+    "tasks": 558,
+    "right_first_time": 0.8925,
+    "edits": 61,
+    "edits_per_100": 10.9319,
+    "operator_hours": 14.3167,
+    "customer_errors": 8,
+    "harm": 1
+   },
+   {
+    "tasks": 521,
+    "right_first_time": 0.906,
+    "edits": 66,
+    "edits_per_100": 12.6679,
+    "operator_hours": 13.8333,
+    "customer_errors": 2,
+    "harm": 2
+   }
+  ]
+ },
+ "derived": {
+  "edit_cut_vs_no_memory": 0.7851,
+  "hours_cut_vs_no_memory": 0.5662,
+  "edit_cut_vs_manual": 0.7074,
+  "harm_ratio_no_replay": 82.5,
+  "harm_ratio_notes": 103.75,
+  "harm_ratio_no_staleness": 1,
+  "errors_cut_vs_no_memory": 0.687
+ },
+ "examples": [
+  {
+   "id": "rule-16",
+   "customer": "cus-8de73ff9",
+   "rule": "No deliveries on Mon at DC Duisburg",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-8ea7af43",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 1,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-8de73ff9",
+     "consignee": "DC Duisburg"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "No deliveries on Mon at DC Duisburg (from email eml-8ea7af43)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 0 of 0 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-17",
+   "customer": "cus-b25320bb",
+   "rule": "No deliveries on Mon at WH Poznan",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-753c13fd",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-bf84cfaf",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 0,
+    "tasks": 5,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-b25320bb",
+     "consignee": "WH Poznan"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "No deliveries on Mon at WH Poznan (from email eml-753c13fd)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 1 of 1 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-18",
+   "customer": "cus-b25320bb",
+   "rule": "Invoices only on Tue",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-33fb6542",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-aba2a475",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-f8fbd8d0",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-eab65c3c",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-a10270f9",
+     "week": 1
+    },
+    {
+     "type": "correction",
+     "id": "cor-f0d61a1b",
+     "week": 2
+    },
+    {
+     "type": "correction",
+     "id": "cor-6a2aea47",
+     "week": 3
+    },
+    {
+     "type": "correction",
+     "id": "cor-356010a8",
+     "week": 3
+    }
+   ],
+   "replay": {
+    "explains": 8,
+    "breaks": 0,
+    "tasks": 13,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-b25320bb"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Invoices only on Tue (from correction cor-33fb6542)"
+    },
+    {
+     "week": 3,
+     "what": "activated",
+     "detail": "replay: 8 of 8 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-25",
+   "customer": "cus-77d9412d",
+   "rule": "Invoice in EUR",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-e7a7e1ea",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-1c870921",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-ce71d549",
+     "week": 0
+    }
+   ],
+   "replay": {
+    "explains": 3,
+    "breaks": 0,
+    "tasks": 9,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Invoice in EUR (from correction cor-e7a7e1ea)"
+    },
+    {
+     "week": 0,
+     "what": "activated",
+     "detail": "replay: 3 of 3 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-26",
+   "customer": "cus-77d9412d",
+   "rule": "Invoices only on Tue",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-d425816c",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-0ce7c803",
+     "week": 1
+    },
+    {
+     "type": "correction",
+     "id": "cor-e8f12182",
+     "week": 4
+    },
+    {
+     "type": "correction",
+     "id": "cor-9386eb3e",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-d1d251b4",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-52fe3ffe",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-fa4b9b3e",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-28f30796",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-bd4d6429",
+     "week": 6
+    }
+   ],
+   "replay": {
+    "explains": 6,
+    "breaks": 3,
+    "tasks": 23,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 0,
+     "what": "proposed",
+     "detail": "Invoices only on Tue (from correction cor-d425816c)"
+    },
+    {
+     "week": 5,
+     "what": "narrowed",
+     "detail": "Invoices only on Tue for air"
+    },
+    {
+     "week": 6,
+     "what": "reopened",
+     "detail": "new correction"
+    }
+   ]
+  },
+  {
+   "id": "rule-144",
+   "customer": "cus-77d9412d",
+   "rule": "Invoices only on Wed",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-91b7558a",
+     "week": 1
+    },
+    {
+     "type": "correction",
+     "id": "cor-2dbadf9c",
+     "week": 4
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 3,
+    "tasks": 23,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 1,
+     "what": "proposed",
+     "detail": "Invoices only on Wed (from correction cor-91b7558a)"
+    }
+   ]
+  },
+  {
+   "id": "rule-145",
+   "customer": "cus-77d9412d",
+   "rule": "Merge DRY and FSC into \"Inland transport\"",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-96718275",
+     "week": 1
+    },
+    {
+     "type": "correction",
+     "id": "cor-01531d09",
+     "week": 1
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 17,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 1,
+     "what": "proposed",
+     "detail": "Merge DRY and FSC into \"Inland transport\" (from correction cor-96718275)"
+    },
+    {
+     "week": 1,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-177",
+   "customer": "cus-8de73ff9",
+   "rule": "Deliveries only 6:00–10:00 at WH Rotterdam",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-30e8b33c",
+     "week": 2
+    },
+    {
+     "type": "correction",
+     "id": "cor-84dccd5c",
+     "week": 2
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 0,
+    "tasks": 9,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-8de73ff9",
+     "consignee": "WH Rotterdam"
+    }
+   },
+   "log": [
+    {
+     "week": 2,
+     "what": "proposed",
+     "detail": "Deliveries only 6:00–10:00 at WH Rotterdam (from email eml-30e8b33c)"
+    },
+    {
+     "week": 4,
+     "what": "activated",
+     "detail": "replay: 1 of 1 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-218",
+   "customer": "cus-8de73ff9",
+   "rule": "No deliveries on Fri",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-e9621b5b",
+     "week": 3
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 1,
+    "tasks": 23,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-8de73ff9"
+    }
+   },
+   "log": [
+    {
+     "week": 3,
+     "what": "proposed",
+     "detail": "No deliveries on Fri (from correction cor-e9621b5b)"
+    }
+   ]
+  },
+  {
+   "id": "rule-255",
+   "customer": "cus-b25320bb",
+   "rule": "No deliveries on Fri",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-3fa413d8",
+     "week": 4
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 5,
+    "tasks": 20,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-b25320bb"
+    }
+   },
+   "log": [
+    {
+     "week": 4,
+     "what": "proposed",
+     "detail": "No deliveries on Fri (from correction cor-3fa413d8)"
+    }
+   ]
+  },
+  {
+   "id": "rule-256",
+   "customer": "cus-77d9412d",
+   "rule": "No deliveries on Mon at WH Poznan",
+   "status": "retired",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-93af4ddb",
+     "week": 4
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 10,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-77d9412d",
+     "consignee": "WH Poznan"
+    }
+   },
+   "log": [
+    {
+     "week": 4,
+     "what": "proposed",
+     "detail": "No deliveries on Mon at WH Poznan (from email eml-e3578f93)"
+    },
+    {
+     "week": 4,
+     "what": "activated",
+     "detail": "replay: 1 of 1 recent outputs explained"
+    },
+    {
+     "week": 7,
+     "what": "expired"
+    },
+    {
+     "week": 10,
+     "what": "reopened",
+     "detail": "new correction"
+    },
+    {
+     "week": 10,
+     "what": "activated",
+     "detail": "narrowed scope; replay 2 of 2"
+    },
+    {
+     "week": 10,
+     "what": "expired"
+    }
+   ]
+  },
+  {
+   "id": "rule-257",
+   "customer": "cus-77d9412d",
+   "rule": "No deliveries on Mon",
+   "status": "rejected",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-93af4ddb",
+     "week": 4
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 1,
+    "tasks": 19,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 4,
+     "what": "proposed",
+     "detail": "No deliveries on Mon (from correction cor-93af4ddb)"
+    },
+    {
+     "week": 10,
+     "what": "narrowed",
+     "detail": "No deliveries on Mon at WH Poznan"
+    }
+   ]
+  },
+  {
+   "id": "rule-307",
+   "customer": "cus-77d9412d",
+   "rule": "Invoices only on Tue for air",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-d425816c",
+     "week": 0
+    },
+    {
+     "type": "correction",
+     "id": "cor-0ce7c803",
+     "week": 1
+    },
+    {
+     "type": "correction",
+     "id": "cor-e8f12182",
+     "week": 4
+    },
+    {
+     "type": "correction",
+     "id": "cor-9386eb3e",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-d1d251b4",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-52fe3ffe",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-fa4b9b3e",
+     "week": 5
+    },
+    {
+     "type": "correction",
+     "id": "cor-28f30796",
+     "week": 5
+    }
+   ],
+   "replay": {
+    "explains": 4,
+    "breaks": 0,
+    "tasks": 5,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-77d9412d",
+     "mode": "air"
+    }
+   },
+   "log": [
+    {
+     "week": 5,
+     "what": "proposed",
+     "detail": "Invoices only on Tue for air (from correction narrowed:rule-26)"
+    },
+    {
+     "week": 5,
+     "what": "activated",
+     "detail": "narrowed scope; replay 4 of 4"
+    }
+   ]
+  },
+  {
+   "id": "rule-311",
+   "customer": "cus-b25320bb",
+   "rule": "Invoices only on Fri",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-1930e537",
+     "week": 6
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 6,
+    "tasks": 20,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-b25320bb"
+    }
+   },
+   "log": [
+    {
+     "week": 6,
+     "what": "proposed",
+     "detail": "Invoices only on Fri (from correction cor-1930e537)"
+    }
+   ]
+  },
+  {
+   "id": "rule-335",
+   "customer": "cus-b25320bb",
+   "rule": "No deliveries on Tue at WH Poznan",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-3e342fed",
+     "week": 7
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 0,
+    "tasks": 10,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-b25320bb",
+     "consignee": "WH Poznan"
+    }
+   },
+   "log": [
+    {
+     "week": 7,
+     "what": "proposed",
+     "detail": "No deliveries on Tue at WH Poznan (from email eml-3e342fed)"
+    },
+    {
+     "week": 8,
+     "what": "activated",
+     "detail": "replay: 1 of 1 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-336",
+   "customer": "cus-b25320bb",
+   "rule": "No deliveries on Wed at WH Poznan",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-afec55ed",
+     "week": 7
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 5,
+    "tasks": 11,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-b25320bb",
+     "consignee": "WH Poznan"
+    }
+   },
+   "log": [
+    {
+     "week": 7,
+     "what": "proposed",
+     "detail": "No deliveries on Wed at WH Poznan (from correction cor-afec55ed)"
+    }
+   ]
+  },
+  {
+   "id": "rule-338",
+   "customer": "cus-77d9412d",
+   "rule": "Merge CUS and DOC into \"Customs & docs\"",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-2d4dc641",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-ff208f3e",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-bcfb7de1",
+     "week": 9
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 21,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 7,
+     "what": "proposed",
+     "detail": "Merge CUS and DOC into \"Customs & docs\" (from email eml-2d4dc641)"
+    },
+    {
+     "week": 9,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-339",
+   "customer": "cus-77d9412d",
+   "rule": "Invoices only on Thu",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-c7f7681c",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-f8dc05a9",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-f96399e3",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-312dadc8",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-5dd893a8",
+     "week": 8
+    },
+    {
+     "type": "correction",
+     "id": "cor-1439429a",
+     "week": 9
+    },
+    {
+     "type": "correction",
+     "id": "cor-9127517c",
+     "week": 9
+    },
+    {
+     "type": "correction",
+     "id": "cor-8e8a6fe4",
+     "week": 11
+    }
+   ],
+   "replay": {
+    "explains": 4,
+    "breaks": 0,
+    "tasks": 21,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 7,
+     "what": "proposed",
+     "detail": "Invoices only on Thu (from email eml-c7f7681c)"
+    },
+    {
+     "week": 7,
+     "what": "narrowed",
+     "detail": "Invoices only on Thu for truck"
+    },
+    {
+     "week": 8,
+     "what": "reopened",
+     "detail": "new correction"
+    },
+    {
+     "week": 8,
+     "what": "narrowed",
+     "detail": "Invoices only on Thu for truck"
+    },
+    {
+     "week": 9,
+     "what": "reopened",
+     "detail": "new correction"
+    },
+    {
+     "week": 9,
+     "what": "activated",
+     "detail": "replay: 4 of 4 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-360",
+   "customer": "cus-77d9412d",
+   "rule": "Invoices only on Thu for truck",
+   "status": "active",
+   "sources": [
+    {
+     "type": "email",
+     "id": "eml-c7f7681c",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-f8dc05a9",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-f96399e3",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-312dadc8",
+     "week": 7
+    },
+    {
+     "type": "correction",
+     "id": "cor-5dd893a8",
+     "week": 8
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 0,
+    "tasks": 5,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-77d9412d",
+     "mode": "truck"
+    }
+   },
+   "log": [
+    {
+     "week": 7,
+     "what": "proposed",
+     "detail": "Invoices only on Thu for truck (from correction narrowed:rule-339)"
+    },
+    {
+     "week": 7,
+     "what": "activated",
+     "detail": "narrowed scope; replay 1 of 1"
+    },
+    {
+     "week": 8,
+     "what": "activated",
+     "detail": "narrowed scope; replay 0 of 0"
+    }
+   ]
+  },
+  {
+   "id": "rule-365",
+   "customer": "cus-8de73ff9",
+   "rule": "Hold invoices without a PO number",
+   "status": "active",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-ee8008a7",
+     "week": 8
+    },
+    {
+     "type": "correction",
+     "id": "cor-9547ae7c",
+     "week": 9
+    }
+   ],
+   "replay": {
+    "explains": 2,
+    "breaks": 0,
+    "tasks": 20,
+    "precision": 1,
+    "scope": {
+     "customer": "cus-8de73ff9"
+    }
+   },
+   "log": [
+    {
+     "week": 8,
+     "what": "proposed",
+     "detail": "Hold invoices without a PO number (from correction cor-ee8008a7)"
+    },
+    {
+     "week": 9,
+     "what": "activated",
+     "detail": "replay: 2 of 2 recent outputs explained"
+    }
+   ]
+  },
+  {
+   "id": "rule-367",
+   "customer": "cus-77d9412d",
+   "rule": "Invoices only on Fri",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-0ec53b55",
+     "week": 8
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 1,
+    "tasks": 23,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 8,
+     "what": "proposed",
+     "detail": "Invoices only on Fri (from correction cor-0ec53b55)"
+    }
+   ]
+  },
+  {
+   "id": "rule-397",
+   "customer": "cus-b25320bb",
+   "rule": "No deliveries on Wed",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-bdac2cb8",
+     "week": 10
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 2,
+    "tasks": 20,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-b25320bb"
+    }
+   },
+   "log": [
+    {
+     "week": 10,
+     "what": "proposed",
+     "detail": "No deliveries on Wed (from correction cor-bdac2cb8)"
+    }
+   ]
+  },
+  {
+   "id": "rule-414",
+   "customer": "cus-8de73ff9",
+   "rule": "Invoices only on Thu",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-e9edad2a",
+     "week": 11
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 13,
+    "tasks": 23,
+    "precision": 0.07142857142857142,
+    "scope": {
+     "customer": "cus-8de73ff9"
+    }
+   },
+   "log": [
+    {
+     "week": 11,
+     "what": "proposed",
+     "detail": "Invoices only on Thu (from correction cor-e9edad2a)"
+    }
+   ]
+  },
+  {
+   "id": "rule-415",
+   "customer": "cus-8de73ff9",
+   "rule": "Invoices only on Wed",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-8158468e",
+     "week": 11
+    }
+   ],
+   "replay": {
+    "explains": 1,
+    "breaks": 11,
+    "tasks": 23,
+    "precision": 0.08333333333333333,
+    "scope": {
+     "customer": "cus-8de73ff9"
+    }
+   },
+   "log": [
+    {
+     "week": 11,
+     "what": "proposed",
+     "detail": "Invoices only on Wed (from correction cor-8158468e)"
+    }
+   ]
+  },
+  {
+   "id": "rule-416",
+   "customer": "cus-77d9412d",
+   "rule": "No deliveries on Tue",
+   "status": "candidate",
+   "sources": [
+    {
+     "type": "correction",
+     "id": "cor-f2f1db0d",
+     "week": 11
+    }
+   ],
+   "replay": {
+    "explains": 0,
+    "breaks": 5,
+    "tasks": 23,
+    "precision": 0,
+    "scope": {
+     "customer": "cus-77d9412d"
+    }
+   },
+   "log": [
+    {
+     "week": 11,
+     "what": "proposed",
+     "detail": "No deliveries on Tue (from correction cor-f2f1db0d)"
+    }
+   ]
+  }
+ ],
+ "customer_names": {
+  "cus-8de73ff9": "Brightwater Living",
+  "cus-b25320bb": "Calder Living",
+  "cus-77d9412d": "Rowan Living"
+ }
+}

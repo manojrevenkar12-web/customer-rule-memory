@@ -33,10 +33,10 @@ It runs as Temporal workflows (a task workflow that produces an output, waits fo
 What the numbers say:
 
 - **Operators edit {{e_cut}} less.** {{e_l}} edits per 100 tasks in the last four weeks, against {{e_n}} with no memory: {{h_cut}} fewer operator hours. {{rft_l}} of outputs are right first time, against {{rft_n}}.
-- **Learning beats configuring by hand.** People who read customers' emails and configure the rule a week later get to {{e_m}}; {{m_cut}} more edits than the memory, because most rules are never written down.
+- **Learning beats configuring by hand.** People who read customers' emails and configure the rule a week later get to {{e_m}}; the memory needs {{m_cut}} fewer edits, because most rules are never written down.
 - **Fewer mistakes reach customers.** {{err_l}} wrong outputs went out, against {{err_n}} with no memory ({{err_cut}} fewer).
 - **Replay is what makes it safe.** Activating every proposal on first evidence made {{harm_nr}} outputs wrong that would have been right; free-text notes in the prompt made {{harm_notes}}, and still needed {{e_notes}} edits per 100. The memory made {{harm_l}}.
-- **Retirement matters.** Without retiring rules operators keep undoing, harm rises to {{harm_ns}}.
+- **Retirement did not pay on held-out.** Without retiring rules operators keep undoing, harm was {{harm_ns}} against {{harm_l}}, and edits were slightly lower; see the findings below.
 - **It learns fast.** {{learned}} of the real rules that mattered were learned, with a median of {{lag}} week from the rule's start.
 
 ## Pre-registered claims: {{held}} held
@@ -49,13 +49,15 @@ Findings from the claims:
 
 {{findings}}
 
+What the two failures mean is written up in [docs/adr/0004-heldout-findings.md](docs/adr/0004-heldout-findings.md) and [HELDOUT_LOG.md](HELDOUT_LOG.md). The claims were not changed.
+
 ## Limits
 
 - **Everything is simulated.** The shippers, their rules, operators and the model's slips come from `configs/world.yml`. The model slips are set, not measured: it over-generalises scope 60% of the time, picks a wrong parameter 8%, misreads an email 10%. The study shows what the design does with those slips, not how often Claude makes them.
 - **The first week has no memory.** It learns from corrections, so someone has to make them: {{w0_l}} edits per 100 in week 1, against {{w0_n}}.
 - **Rare rules go unlearned.** {{never}} real rules that mattered were never learned, mostly scoped rules that came up only a few times. Two pieces of agreeing evidence is the bar; lowering it raises harm.
 - **Some wrong rules stay live.** {{wrong_active}} live rules at the end differ from the customer's real rule, mostly in scope, and behave the same on every task seen so far. Replay cannot tell them apart until a task does.
-- **Scope narrowing barely matters here** ({{e_ns}} edits per 100 without it). Enough proposals come with the right scope; it is kept because it is cheap and helps when they do not.
+- **Scope narrowing mattered more than expected.** Without it, {{e_ns}} edits per 100 against {{e_l}}: more than the 10% the limit claim allowed.
 - **The console runs the simulated proposer.** The Claude proposer (`src/platform/llm.ts`) is wired into the Temporal worker and validated by tests on its parser, not run in CI.
 
 ## Designs
