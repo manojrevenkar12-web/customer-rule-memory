@@ -93,4 +93,6 @@ TEMPORAL_TEST=1 npm test                                                 # runs 
 | `db/schema.sql` | Postgres schema: memory snapshot per customer, append-only rule events |
 | `docs/adr`, `HELDOUT_LOG.md` | Decisions and the record of the held-out run |
 
+Every CI run builds the console, drives it in a browser and attaches screenshots as the `screens` artifact.
+
 README.md is generated from `docs/README.template.md`; do not edit it by hand.
