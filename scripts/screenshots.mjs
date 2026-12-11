@@ -12,7 +12,7 @@ await page.locator("ul li button[aria-expanded]").first().click();
 await page.locator("#h-ledger").scrollIntoViewIfNeeded();
 await page.screenshot({ path: `${out}/ledger.png`, clip: { x: 0, y: (await page.locator("#h-ledger").boundingBox()).y - 20, width: 1280, height: 640 } });
 await page.goto(`${base}/console`, { waitUntil: "networkidle" });
-for (let i = 0; i < 4; i++) { await page.getByRole("button", { name: /^Run week/ }).click(); await page.waitForResponse((r) => r.url().endsWith("/api/demo") && r.request().method() === "POST"); }
+for (let i = 0; i < 4; i++) { await page.getByRole("button", { name: /^Run week/ }).first().click(); await page.waitForResponse((r) => r.url().endsWith("/api/demo") && r.request().method() === "POST"); }
 await page.waitForTimeout(400);
 await page.screenshot({ path: `${out}/console.png`, fullPage: false });
 await browser.close();
