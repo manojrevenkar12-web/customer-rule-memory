@@ -45,3 +45,11 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npx next build
+      - name: Screenshots
+        run: |
+          npm i --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          (npx next start -p 3000 &) && npx wait-on -t 60000 http://localhost:3000
+          mkdir -p screens && node scripts/screenshots.mjs screens
+      - uses: actions/upload-artifact@v4
+        with: { name: screens, path: screens }

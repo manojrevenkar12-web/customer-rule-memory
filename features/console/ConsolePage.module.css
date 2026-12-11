@@ -6,8 +6,8 @@
 .primary { background: var(--c-signal); color: var(--c-sheet); border: 1px solid var(--c-signal); }
 .primary:hover:not(:disabled) { background: var(--c-ink); border-color: var(--c-ink); }
 .secondary { background: var(--c-sheet); color: var(--c-ink); border: 1px solid var(--c-ink); }
+.primary:disabled, .secondary:disabled, .link:disabled { opacity: .5; cursor: not-allowed; }
 .link { background: none; border: 0; color: var(--c-harm); text-decoration: underline; padding-inline: var(--sp-2); }
-button:disabled { opacity: .5; cursor: not-allowed; }
 .weeks { display: flex; align-items: flex-end; gap: var(--sp-2); height: 120px; list-style: none; margin: 0 0 var(--sp-6); padding: 0 0 22px;
   border-bottom: 1px solid var(--c-rule); position: relative; }
 .weeks li { position: relative; flex: 0 0 28px; height: 100%; display: flex; align-items: flex-end; }
